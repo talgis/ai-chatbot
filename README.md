@@ -60,6 +60,7 @@ chatbot/
 - **`/auth`** - Login/Register forms with tab switching
 - **`/chat`** - Main chat interface (protected route)
 
+
 ### State Management
 
 ```typescript
@@ -75,6 +76,16 @@ interface ChatStore {
   setUser, setToken, setConversations, addMessage, etc.
 }
 ```
+
+
+## Screenshots
+
+### Authentication Page
+![Login Page](photos/login.jpeg)
+
+### Chat Interface
+![Chat Interface](photos/chat.jpeg)
+
 
 ## Backend Modules
 
